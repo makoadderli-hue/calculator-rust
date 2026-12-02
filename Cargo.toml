@@ -6,6 +6,10 @@ rust-version = "1.76"
 description = "Настраиваемый калькулятор на Rust (Windows, Linux, ChromeOS)"
 license = "MIT"
 
+[[bin]]
+name = "rust-calculator"
+path = "main.rs"
+
 [dependencies]
 eframe = { version = "0.29", features = ["persistence"] }
 serde = { version = "1", features = ["derive"] }
